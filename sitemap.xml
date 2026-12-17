@@ -110,13 +110,13 @@
   </url>
   <url>
     <loc>https://www.silentpenguintax.com/zh/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.silentpenguintax.com/zh/expat-tax/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -169,6 +169,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.silentpenguintax.com/zh/guides/first-us-tax-year-new-immigrants/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.silentpenguintax.com/zh/guides/october-15-deadline-what-is-due/</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -194,13 +200,13 @@
   </url>
   <url>
     <loc>https://www.silentpenguintax.com/zh-cn/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.silentpenguintax.com/zh-cn/expat-tax/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -249,6 +255,12 @@
   <url>
     <loc>https://www.silentpenguintax.com/zh-cn/guides/streamlined-foreign-offshore-sfop/</loc>
     <lastmod>2026-10-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.silentpenguintax.com/zh-cn/guides/first-us-tax-year-new-immigrants/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

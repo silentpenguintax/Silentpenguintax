@@ -37,10 +37,12 @@ Key facts:
 - [Haven't Filed Taxes in Years? Your Options](https://www.silentpenguintax.com/guides/havent-filed-taxes-in-years/): The six-year look-back, penalties only on unpaid tax, three-year refund window, substitute returns, and the streamlined route for foreign accounts.
 - [中文 deadline 及補報指南(繁 / 简)](https://www.silentpenguintax.com/zh/guides/october-15-deadline-what-is-due/): 10 月 15 日期限、延期不等於延繳、海外人士 checklist、多年未報稅 — 均有繁體及簡體版本(/zh/guides/ 與 /zh-cn/guides/)。
 - [FBAR 中文指南](https://www.silentpenguintax.com/zh/guides/who-must-file-fbar/): FBAR 是什麼、誰需要申報;香港及台灣的銀行戶口、郵局、聯名戶口、強積金、勞退與儲蓄保險的申報規則。
+- [來美第一個稅務年度:新移民報稅指南](https://www.silentpenguintax.com/zh/guides/first-us-tax-year-new-immigrants/): 稅務居民身份由哪天開始(綠卡及實質居留測試)、首年雙重身份稅表、夫妻全年居民合併申報及首年選擇、成為居民後的海外收入、FBAR / Form 8938 / Form 3520,以及抵美前的規劃清單。
 - [SDOP 中文指南](https://www.silentpenguintax.com/zh/guides/streamlined-domestic-offshore-sdop/): 漏報海外收入及戶口的簡化補救程序 — 資格、5% 罰款與 Form 14654。
 
 - [简体中文主页 — 华人移民美国税务](https://www.silentpenguintax.com/zh-cn/): 中英双语 CPA 服务:海外账户申报、国内理财与公积金、加密货币、自愿披露。
 - [FBAR 简体中文指南](https://www.silentpenguintax.com/zh-cn/guides/who-must-file-fbar/): 谁需要申报 FBAR;国内银行账户、联名账户、理财与住房公积金的申报规则。
+- [来美第一个税务年度:新移民报税指南](https://www.silentpenguintax.com/zh-cn/guides/first-us-tax-year-new-immigrants/): 税务居民身份从哪天开始(绿卡及实质居留测试)、首年双重身份税表、夫妻全年居民合并申报及首年选择、成为居民后的海外收入、FBAR / Form 8938 / Form 3520,以及抵美前的规划清单。
 - [SDOP 简体中文指南](https://www.silentpenguintax.com/zh-cn/guides/streamlined-domestic-offshore-sdop/): 漏报海外收入及账户的简化补救程序 — 资格、5% 罚款与 Form 14654。
 
 - [中文服務頁(繁體)](https://www.silentpenguintax.com/zh/expat-tax/) — 移民及跨境稅務;另有 [加密貨幣](https://www.silentpenguintax.com/zh/crypto-tax/)、[海外自願披露](https://www.silentpenguintax.com/zh/streamlined-offshore/)、[信託及遺產](https://www.silentpenguintax.com/zh/trust-tax/)、[S 公司](https://www.silentpenguintax.com/zh/s-corp-tax/)。
